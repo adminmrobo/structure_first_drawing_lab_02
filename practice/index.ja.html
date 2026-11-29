@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ja", "auto": true, "key": "structure_first_drawing__lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>構造から描く研究室 02 · 実践編 5部 — 実践練習場</title>
+<meta name="description" content="接点探偵（姿勢ごとの接点）、フリル工房（ギャザー比率）、照明室（光源角度と明るい面の幅）、宿題机（順序チェックと依頼文）の四つで実際に運営しながら、1〜4部を一緒に練習します。">
+<meta property="og:type" content="article"><meta property="og:title" content="構造から描く研究室 02 · 実践編 5部 — 実践練習場"><meta property="og:description" content="接点探偵（姿勢ごとの接点）、フリル工房（ギャザー比率）、照明室（光源角度と明るい面の幅）、宿題机（順序チェックと依頼文）の四つで実際に運営しながら、1〜4部を一緒に練習します。">
+<meta property="og:image" content="https://adminmrobo.github.io/structure_first_drawing_lab_02/assets/og/og_05.jpg"><meta property="og:url" content="https://adminmrobo.github.io/structure_first_drawing_lab_02/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --><link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">構造から描く <i>実践編</i></a><div class="links"><a href="#contact">接点探偵</a><a href="#frill">フリル工房</a><a href="#light">照明室</a><a href="#homework">宿題机</a><a href="#wrap">まとめ</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_05"><img class="art" src="../assets/img/cover_05.webp" alt="研究室の操作台 · 実践練習場" width="1920" height="1080" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">5部 · 最終章</span><h1>実践練習場</h1>
+<p class="lead">四つの作業場を直接運営します。<span style="color:var(--green)">緑の操作盤</span>は与えられた環境、<span style="color:var(--blue)">青の操作盤</span>は自分の決定です。ミッションは直接操作して判定されます。</p>
+<p class="byline">文 · アン・サンソン（(株)M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-11-23 · v1.0</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="contact">接点探偵</button><button type="button" data-t="frill">フリル工房</button><button type="button" data-t="light">照明室</button><button type="button" data-t="homework">宿題机</button></div>
+<div class="scene" id="contact"><h2>接点探偵 — 姿勢ごとに接点を探す</h2><div class="box"><b>状況</b> — モデルの姿勢が変わると接点も変わります。姿勢を見て、布が引っかかったり押さえられたりしている場所をすべて選んでください。間違った場所を選ぶと減点です。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>モデルの姿勢 <select name="pose"><option value="hip">立って片手を腰（ハル）</option><option value="up">両腕を上げる（ハル）</option><option value="sit">床に座る（モア、ブレザー）</option><option value="walk">歩く（シア）</option></select></label></div><div class="ctrl ctl-me"><label><input type="checkbox" name="sp0"> 肩の頂点</label><label><input type="checkbox" name="sp1"> 胸の上</label><label><input type="checkbox" name="sp2"> 腰に当てた手</label><label><input type="checkbox" name="sp3"> 曲がった肘</label><label><input type="checkbox" name="sp4"> 前に出た膝</label><label><input type="checkbox" name="sp5"> 脇の下</label><label><input type="checkbox" name="sp6"> お尻</label><label><input type="checkbox" name="sp7"> 留めたボタン</label><label><input type="checkbox" name="sp8"> 膝の裏</label><label><input type="checkbox" name="sp9"> 背中の真ん中</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>&#x27;서서 한 손 허리&#x27;에서 틀린 고름 없이 접점 모두 찾기</li><li>&#x27;바닥에 앉기&#x27;에서 틀린 고름 없이 접점 모두 찾기</li><li>서로 다른 세 자세를 &#x27;등 한가운데&#x27;를 한 번도 고르지 않고 통과하기</li></ol></div>
+<p class="muted">復習：<a href="../01_standing.html#s1">1部 1段階 接点</a> · <a href="../03_sitting.html#s1">3部 1段階 関節</a></p></div>
+<div class="scene" id="frill"><h2>フリル工房 — 波を設計する</h2><div class="box"><b>状況</b> — エプロンの裾にフリルを縫い付けます。縫い付ける帯の長さと布の厚さは注文で決まっており、布の長さと波の幅は自分で決めます。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>縫い付ける帯の長さ（cm） <input type="range" name="band" min="40" max="100" step="5" value="60"></label><label>布の厚さ <select name="thick"><option value="thin">薄い布</option><option value="thick">厚い布</option></select></label></div><div class="ctrl ctl-me"><label>布の長さ（cm） <input type="range" name="cloth" min="40" max="300" step="5" value="90"></label><label>波の幅(cm) <input type="range" name="wave" min="2" max="10" step="1" value="5"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>ギャザー比率をちょうど2.0にする</li><li>波の数をちょうど15個にする</li><li>比率はそのままで波の幅だけ2倍にし、深さも2倍になることを確かめる</li></ol></div>
+<p class="muted">復習：<a href="../02_frills.html#s1">2部 1段階 フリル</a> · <a href="../02_frills.html#s3">2部 3段階 大きな線を先に</a></p></div>
+<div class="scene" id="light"><h2>照明室 — 場面に合った光源を置く</h2><div class="box"><b>状況</b> — 場面の注文に合わせて光源を置きます。モデルは円柱のように単純に見ます。上から見た光源の角度φと光源の高さを決めてください。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>場面の注文 <select name="order"><option value="portrait">写真館の人物（明るい面の幅 70〜80%）</option><option value="stage">舞台の床照明（下からの光）</option><option value="rim">逆光のシルエット（明るい面の幅 10%以下）</option></select></label></div><div class="ctrl ctl-me"><label>光源の角度φ（°） <input type="range" name="phi" min="0" max="180" step="5" value="90"></label><label>光源の高さ(°) <input type="range" name="elev" min="-60" max="80" step="5" value="30"></label><label>光の左右 <select name="side"><option value="-1">左</option><option value="1">右</option></select></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>明るい面の幅を75% ± 3%にする</li><li>光源の高さを0より下げ、下面を上面より明るくする</li><li>明るい面の幅10%以下の逆光を作る</li></ol></div>
+<p class="muted">復習：<a href="../04_light_dir.html#s2">4部 2段階 下からの光</a> · <a href="../04_light_dir.html#s4">4部 4段階 角度</a></p></div>
+<div class="scene" id="homework"><h2>宿題机 — 順番に描いて依頼文を作る</h2><div class="box"><b>状況</b> — 練習用線画を一枚選び、描く順序をボタンで順番に押してください。順序をすべて当てると、同じ絵をAIに依頼する文が完成します。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>練習の絵 <select name="pic"><option value="haru_hoodie">ハル · フーディー、片手を腰</option><option value="sia_maid">シア · メイド服、スカートの端を持つ</option><option value="moa_sit">モア · ブレザー、床に座る</option><option value="trio_walk">ハル · 半袖シャツ、歩く</option></select></label><label>光源 <select name="lt"><option value="top">上</option><option value="left">左前</option><option value="right">右</option><option value="below">下</option></select></label></div><div class="ctrl ctl-me"><div style="width:100%"><p class="hint">下のボタンを描く順番に押してください（順番はばらばらです）。</p><div class="opts"><button type="button" class="btn hw" data-k="1">接点を打つ</button><button type="button" class="btn hw" data-k="5">落ちる影の持ち主を確認</button><button type="button" class="btn hw" data-k="3">大きな形の影</button><button type="button" class="btn hw" data-k="0">光源を確認</button><button type="button" class="btn hw" data-k="4">しわ・段差の影</button><button type="button" class="btn hw" data-k="2">大きなしわ（関節・頂点・作られたしわ）</button></div><button type="button" class="btn" data-reset="1" style="margin-top:8px">最初から</button></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"><div class="promptbox"><b>完成した依頼文</b><pre aria-live="polite">順序を最後まで当てると依頼文が現れます。</pre><button type="button" class="btn copy">コピーする</button></div></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>六つの段階を一度も間違えずに順番どおり完成させる</li><li>違う練習の絵二枚で順序を完成させる</li><li>&#x27;아래&#x27; 광원으로 완성해 요청문에 &#x27;턱 아래가 밝다&#x27;가 들어가게 하기</li></ol></div>
+<p class="muted">復習：<a href="../01_standing.html#s4">1部 4段階 大きな形を先に</a> · <a href="../index.html#map">どの部でも同じ順序</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>まとめ — 四つの作業場に共通する問い</h2>
+<div class="box"><p>接点探偵で見つけた点はしわの出発点であり、フリル工房の比率は作られたしわの深さであり、照明室の角度は影の広がりです。宿題机はこの三つを一枚の絵に順番に入れていく手順です。四つをつなぐ問いはこれです：<b>「光と接点を先に決め、大きいものから小さいものへの順で入れたか？」</b></p>
+<p class="hint">限界：この練習場の布と照明の計算は、原理を示すために大きく単純化しています。数値は教育用の例であり、実際の服・描画道具・レンダラーの値とは異なります。</p></div>
+<div class="next"><a href="../04_light_dir.html">← 4部 光の方向</a><a href="../index.html">目次へ</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知識索引 — このページで探す</h2>
+<p class="muted">このページに出てきた概念・方法・たとえ・使い道をまとめました。検索して、「説明を見る」で本文に戻れます。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>オントロジー・書誌パッケージ — ファイルでダウンロード</h2>
+<p class="muted">知識索引を出典とともにファイルでダウンロードします。書誌管理はBibTeX・RIS、オントロジー編集はTurtle、グラフツールはCSV、複数ページの統合はkg.jsonです。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 02 · 실천편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice simulator", "ja": "実践練習場"}, "page": "practice/index.html", "anchor": "#contact", "definition": {"ko": "접점·프릴·조명·숙제 순서를 직접 운영해 본다", "ja": "接点・フリル・照明・宿題の順序を直接運営して練習する"}, "source": "lab:work/structure_first_drawing_02", "domain": ["art"]}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice simulator", "@language": "en"}], "skos:definition": "접점·프릴·조명·숙제 순서를 직접 운영해 본다", "schema:url": "https://adminmrobo.github.io/structure_first_drawing_lab_02/practice/index.html#contact"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "date_2018_wrinkles", "title": "デジタルツールで描く！服のシワと影の描き方", "author": "ダテナオト", "year": 2018, "note": "マイナビ出版. 3장 실천편(p.131~143)과 출판사 특전 PDF의 연습 구성(서 있는 자세·주름 많은 옷·앉은 자세·광원 방향별 그림자)을 참고. 그림·문장·사진·도식은 옮기지 않고 연구실 캐릭터와 실험으로 새로 구성"}, {"id": "lambert_1760", "title": "Photometria (Lambert's cosine law)", "author": "Johann Heinrich Lambert", "year": 1760, "note": "면의 밝기 = cos θ = 면 방향 · 빛 방향. https://en.wikipedia.org/wiki/Lambert%27s_cosine_law"}, {"id": "cao_2017_openpose", "title": "Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields", "author": "Zhe Cao, Tomas Simon, Shih-En Wei, Yaser Sheikh", "year": 2017, "note": "CVPR 2017. arXiv:1611.08050 — 관절점(포즈) 추정, 접점과 관절 가이드의 배경"}, {"id": "zhang_2023_controlnet", "title": "Adding Conditional Control to Text-to-Image Diffusion Models", "author": "Lvmin Zhang, Anyi Rao, Maneesh Agrawala", "year": 2023, "note": "ICCV 2023. arXiv:2302.05543 — 포즈·깊이 지도 가이드"}, {"id": "zhang_2025_iclight", "title": "Scaling In-the-Wild Training for Diffusion-based Illumination Harmonization and Editing by Imposing Consistent Light Transport", "author": "Lvmin Zhang, Anyi Rao, Maneesh Agrawala", "year": 2025, "note": "ICLR 2025 (IC-Light) — AI 다시 조명"}, {"id": "ho_2020_ddpm", "title": "Denoising Diffusion Probabilistic Models", "author": "Jonathan Ho, Ajay Jain, Pieter Abbeel", "year": 2020, "note": "NeurIPS 2020. arXiv:2006.11239 — 큰 구조부터 그려 나가는 확산 모델"}, {"id": "jakobsen_2001_verlet", "title": "Advanced Character Physics", "author": "Thomas Jakobsen", "year": 2001, "note": "GDC 2001 — 실험의 점과 막대(베를레) 천 계산"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "構造から描く 研究室02 · 実践編", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-11-23", "version": "v1.0", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 02 · 실천편", "language": ["ja"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出典・参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>資料</th><th>このシリーズで使った箇所</th></tr></thead><tbody><tr><td>[1]</td><td>ダテナオト (2018). デジタルツールで描く！服のシワと影の描き方</td><td>マイナビ出版。3章 実践編（p.131〜143）と出版社特典PDFの練習構成（立つ姿勢・しわの多い服・座る姿勢・光源方向別の影）を参考。絵・文章・写真・図は写さず、研究室のキャラクターと実験で新しく構成。</td></tr><tr><td>[2]</td><td>Johann Heinrich Lambert (1760). Photometria (Lambert&#x27;s cosine law)</td><td>面の明るさ = cos θ = 面の向き · 光の向き。https://en.wikipedia.org/wiki/Lambert%27s_cosine_law</td></tr><tr><td>[3]</td><td>Zhe Cao, Tomas Simon, Shih-En Wei, Yaser Sheikh (2017). Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields</td><td>CVPR 2017. arXiv:1611.08050 — 関節点（ポーズ）推定、接点と関節ガイドの背景</td></tr><tr><td>[4]</td><td>Lvmin Zhang, Anyi Rao, Maneesh Agrawala (2023). Adding Conditional Control to Text-to-Image Diffusion Models</td><td>ICCV 2023. arXiv:2302.05543 — ポーズ・深度マップによるガイド</td></tr><tr><td>[5]</td><td>Lvmin Zhang, Anyi Rao, Maneesh Agrawala (2025). Scaling In-the-Wild Training for Diffusion-based Illumination Harmonization and Editing by Imposing Consistent Light Transport</td><td>ICLR 2025 (IC-Light) — AIによる再照明</td></tr><tr><td>[6]</td><td>Jonathan Ho, Ajay Jain, Pieter Abbeel (2020). Denoising Diffusion Probabilistic Models</td><td>NeurIPS 2020. arXiv:2006.11239 — 大きな構造から描いていく拡散モデル</td></tr><tr><td>[7]</td><td>Thomas Jakobsen (2001). Advanced Character Physics</td><td>GDC 2001 — 実験の点と棒（ベルレ）による布の計算</td></tr></tbody></table></div>
+<h3>例示値・説明用の数字</h3>
+<p>腕・膝の厚み、曲げ角度、ギャザー比率、スカートの周囲、段差の高さ、光源の角度、評価団の点数は、すべて原理を示すための例示値です。実際の体・服・絵のツールの値は、それぞれ異なります。</p>
+<p>練習用の線画・写真は原書に載っています。このページは原書の絵・写真を写しておらず、練習時には原書か自分で撮った写真を手元に置いてください。絵の中の人物はすべて研究室の架空のキャラクターです。</p>
+<p>キャラクターの名前・設定・絵は、著作権者 Ahn Sangsun の許可なく使用できません。キャラクター画像：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>。</p>
+<p>文 · アン・サンソン（(株)M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-11-23 · v1.0</p>
+<p><a href="../index.html">目次</a> · <a href="../01_standing.html">1部</a> · <a href="../02_frills.html">2部</a> · <a href="../03_sitting.html">3部</a> · <a href="../04_light_dir.html">4部</a> · <a href="../practice/index.html">5部 実践練習場</a> · <a href="https://github.com/adminmrobo/structure_first_drawing_lab_02">リポジトリ</a> · <a href="https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/">基礎編</a></p>
+</div></footer>
+<script src="../assets/panels.ja.js"></script>
+</body></html>
