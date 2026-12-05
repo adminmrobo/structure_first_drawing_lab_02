@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 02 · 실천편 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/structure_first_drawing_lab_02/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `The hood rests on the shoulders; the strings hang straight.`  
    2세트: `The hood rests on the shoulders and the back of the neck in 2-3 soft folds; both drawstrings hang straight down with gravity.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Frills open outward from the seam.`  
    2세트: `Ruffles open away from the seam; they never fold back inward toward the body.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Add contact shadows under the feet and the stool.`  
    2세트: `Add a small dark contact shadow directly under the feet and the stool legs so the figure sits on the floor.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.

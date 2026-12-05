@@ -1,6 +1,6 @@
 {
  "title": "런웨이 — AI에게 건네는 드로잉 규칙 · 구조 먼저 그리기 연구실 02 · 실천편",
- "version": "1.0",
+ "version": "1.1",
  "source": "https://adminmrobo.github.io/structure_first_drawing_lab_02/runway.html",
  "baseline": [
   {
@@ -45,7 +45,7 @@
      "en_reinforced": "The hood rests on the shoulders and the back of the neck in 2-3 soft folds; both drawstrings hang straight down with gravity."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a white stool at the end of the runway), soft daylight, a few audience silhouettes far in the background. Framing: full body.\nCharacter: Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.\nOutfit: loose lavender hoodie, knee-length pleated skirt, black tights, sneakers.\nPose: standing at the end of the runway, weight on one leg.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Work in order: contact points first (shoulders, chest, elbows), then the main folds from them, then the shadows that sit on those folds.\n2. Weight on the right leg: the skirt and hoodie pull diagonally toward the right hip, folds point there.\n3. The hood rests on the shoulders and the back of the neck in 2-3 soft folds; both drawstrings hang straight down with gravity.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "sia": {
@@ -72,7 +72,7 @@
      "en_reinforced": "Ruffles open away from the seam; they never fold back inward toward the body."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a white stool at the end of the runway), soft daylight, a few audience silhouettes far in the background. Framing: full body.\nCharacter: Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings.\nOutfit: classic long-sleeved calf-length navy dress with a frilled white apron and a ribbon at the collar (lab costume).\nPose: standing with a small turn, apron frills swaying.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Draw each frill as one ruffled band: wavy only along the outer border, the inner edge stays gathered and straight.\n2. Every ribbon: one center knot, exactly two loops, two tails hanging down with gravity.\n3. Ruffles open away from the seam; they never fold back inward toward the body.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "moa": {
@@ -99,10 +99,69 @@
      "en_reinforced": "Add a small dark contact shadow directly under the feet and the stool legs so the figure sits on the floor."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a white stool at the end of the runway), soft daylight, a few audience silhouettes far in the background. Framing: full body.\nCharacter: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.\nOutfit: cream blouse with a ribbon tie, long flared skirt, cardigan.\nPose: sitting on a white stool at the end of the runway, legs together, hands on the knees.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Light from the upper right: every shadow — face, folds, frills, floor — falls to the lower left. No shadow may point another way.\n2. Seated: fabric bunches in 2-3 folds at the front of the hips and across the knees; wherever layers overlap (cardigan over blouse, skirt over the stool) the upper layer casts a thin shadow on the one below.\n3. Add a small dark contact shadow directly under the feet and the stool legs so the figure sits on the floor.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   }
  },
- "judging": {},
+ "judging": {
+  "s1": {
+   "haru": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  },
+  "s2": {
+   "haru": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  }
+ },
  "note": "규칙 속 숫자는 예시값입니다."
 }
