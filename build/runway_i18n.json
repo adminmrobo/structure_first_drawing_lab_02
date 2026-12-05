@@ -1,0 +1,314 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab 02 · Practice",
+  "theme": "contact → folds → shadow · frills · sitting · light direction",
+  "stage": "the end of the runway with a stool",
+  "parts": [
+   "Part 1 Standing",
+   "Part 2 Frills",
+   "Part 3 Sitting",
+   "Part 4 Light direction"
+  ],
+  "rules": {
+   "haru": [
+    "Build in order: contact points → folds → shadows.",
+    "Clothes pull toward the weight-bearing leg.",
+    "The hood rests on the shoulders and back of the neck; the strings hang straight with gravity."
+   ],
+   "sia": [
+    "Frills: block in the mass first, waves only at the outer edge.",
+    "A ribbon is one knot, two loops and two tails.",
+    "Frills open outward from the seam."
+   ],
+   "moa": [
+    "This time the light is at the upper right — move every shadow with it.",
+    "Where layers overlap, the upper fabric casts a shadow on the lower one.",
+    "Add contact shadows under the feet and the stool to set them on the floor."
+   ]
+  },
+  "weak": [
+   "pinned the ribbon's loop and tail count with 'exactly'",
+   "tied the light direction into one sentence, floor shadow included",
+   "wrote where the folds go in the seated pose as numbers"
+  ],
+  "outfit": {
+   "haru": "lavender hoodie and pleated skirt",
+   "sia": "calf-length navy dress with a frilled apron",
+   "moa": "ribbon blouse and long skirt, seated on a stool"
+  },
+  "comments": {
+   "x1": "Moa's red plaid bow tie appears in both sets. The character sheet's outfit overwrote the requested ribbon blouse.",
+   "x2": "Both sets kept the rule that moved the light to the upper right — the shadows fall to the lower left.",
+   "x3": "Both the seated and standing poses look natural.",
+   "teacher": "Missed: 'clothes pulled toward the weight leg' and 'two ribbon loops'. For Moa, the attached reference — not the rules — decided the outfit. When you attach a reference, write the outfit line more strongly."
+  },
+  "actual": {
+   "s1_haru": "The hood strings hang straight. The clothes pulling toward the weight leg is weak",
+   "s1_sia": "Dress with a frilled apron. The frills open outward",
+   "s1_moa": "Seated on the stool. The shadow falls to the lower left. The red plaid bow tie and white socks look like school clothes",
+   "s2_haru": "The skirt turned light purple. The pose is similar to Set 1",
+   "s2_sia": "Almost the same as Set 1. The collar ribbon is too small to count its loops",
+   "s2_moa": "A clear contact shadow under the stool legs. The plaid bow tie is still there"
+  }
+ },
+ "zh": {
+  "short": "先看结构的绘画实验室 02 · 实践篇",
+  "theme": "接触点 → 褶皱 → 阴影 · 荷叶边 · 坐姿 · 光源",
+  "stage": "放着椅子的T台尽头",
+  "parts": [
+   "第1部 站姿",
+   "第2部 荷叶边",
+   "第3部 坐姿",
+   "第4部 光源"
+  ],
+  "rules": {
+   "haru": [
+    "按接触点 → 褶皱 → 阴影的顺序叠加。",
+    "衣服被拉向承重的那条腿。",
+    "帽子搭在肩上和后颈，抽绳受重力笔直垂下。"
+   ],
+   "sia": [
+    "荷叶边先画整体，波浪只在外缘。",
+    "蝴蝶结是一个结、两个圈、两条尾巴。",
+    "荷叶边从缝线处向外张开。"
+   ],
+   "moa": [
+    "这次光源在右上 — 所有阴影一起移动。",
+    "布料重叠时，上层布在下层布上投下阴影。",
+    "在脚和椅子下方加接触阴影，让它们落在地上。"
+   ]
+  },
+  "weak": [
+   "用“正好”钉死蝴蝶结的圈和尾巴数量",
+   "把光源方向连同地面阴影写成一句",
+   "用数字写出坐姿褶皱的位置"
+  ],
+  "outfit": {
+   "haru": "淡紫色连帽衫和百褶裙",
+   "sia": "带荷叶边围裙的及小腿藏青连衣裙",
+   "moa": "蝴蝶结衬衫和长裙，坐在椅子上"
+  },
+  "comments": {
+   "x1": "Moa的红格子领结两组都出现了。设定表的服装盖过了要求的蝴蝶结衬衫。",
+   "x2": "把光源换到右上的规则两组都遵守了，阴影在左下。",
+   "x3": "坐姿和站姿都很自然。",
+   "teacher": "漏掉的是“被拉向承重腿的衣服”和“两个蝴蝶结圈”。Moa的服装不是规则定的，而是附上的参考图定的 — 附参考图时要把服装那一行写得更重。"
+  },
+  "actual": {
+   "s1_haru": "帽衫抽绳笔直垂下。衣服被拉向承重腿不明显",
+   "s1_sia": "带荷叶边围裙的连衣裙。荷叶边向外张开",
+   "s1_moa": "坐在椅子上。阴影落在左下。红格子领结和白袜子看起来像校服",
+   "s2_haru": "裙子变成浅紫色。姿势和第1组相近",
+   "s2_sia": "和第1组几乎一样。领口蝴蝶结太小，数不清有几个圈",
+   "s2_moa": "椅子腿下的接触阴影很清楚。格子领结还在"
+  }
+ },
+ "ja": {
+  "short": "構造から描く研究室 02 · 実践編",
+  "theme": "接点 → しわ → 影 · フリル · 座り · 光源",
+  "stage": "椅子が置かれたランウェイの端",
+  "parts": [
+   "第1部 立ちポーズ",
+   "第2部 フリル",
+   "第3部 座る",
+   "第4部 光源"
+  ],
+  "rules": {
+   "haru": [
+    "接点 → しわ → 影の順に重ねる。",
+    "重心をかけた脚の側へ服が引っぱられる。",
+    "フードは肩と首の後ろにかかり、ひもは重力でまっすぐ垂れる。"
+   ],
+   "sia": [
+    "フリルはかたまりが先、波は外の縁だけ。",
+    "リボンは結び目1つ、輪2つ、たれ2本。",
+    "フリルは縫い目から外側へ開く。"
+   ],
+   "moa": [
+    "今回の光源は右上 — すべての影を一緒に動かす。",
+    "重なった布は、上の布が下の布に影を落とす。",
+    "足と椅子の下に接地の影を入れて床に置く。"
+   ]
+  },
+  "weak": [
+   "リボンの輪とたれの数を「ちょうど」で固定した",
+   "光源の向きを床の影まで一文にまとめた",
+   "座ったときのしわの位置を数字で書いた"
+  ],
+  "outfit": {
+   "haru": "ラベンダーのパーカーとプリーツスカート",
+   "sia": "フリルエプロン付きのふくらはぎ丈の紺のワンピース",
+   "moa": "リボンブラウスとロングスカート、椅子に座ったポーズ"
+  },
+  "comments": {
+   "x1": "モアの赤いチェックの蝶ネクタイが両セットに入りました。設定シートの衣装が頼んだリボンブラウスを上書きしています。",
+   "x2": "光源を右上に変えるルールは両セットとも守りました。影は左下です。",
+   "x3": "座りポーズも立ちポーズも自然です。",
+   "teacher": "見落としは「重心の脚へ引っぱられる服」と「リボンの輪2つ」。モアはルールではなく添付した参考画像が衣装を決めてしまいました — 参考画像を付けるときは衣装の行をもっと強く書きましょう。"
+  },
+  "actual": {
+   "s1_haru": "パーカーのひもがまっすぐ垂れる。重心の脚へ服が引っぱられる様子は弱い",
+   "s1_sia": "フリルエプロン付きのワンピース。フリルは外側へ開く",
+   "s1_moa": "椅子に座ったポーズ。影は左下に落ちる。赤いチェックの蝶ネクタイと白い靴下が学校の服のように見える",
+   "s2_haru": "スカートが薄紫に変わった。ポーズは第1セットと似ている",
+   "s2_sia": "第1セットとほぼ同じ。襟のリボンの輪は小さくて数を確かめにくい",
+   "s2_moa": "椅子の脚の下の接地の影がはっきりしている。チェックの蝶ネクタイはそのまま"
+  }
+ },
+ "ru": {
+  "short": "Студия «Сначала структура» 02 · Практика",
+  "theme": "опора → складки → тень · оборки · посадка · направление света",
+  "stage": "конец подиума с табуретом",
+  "parts": [
+   "Часть 1 Стоя",
+   "Часть 2 Оборки",
+   "Часть 3 Сидя",
+   "Часть 4 Направление света"
+  ],
+  "rules": {
+   "haru": [
+    "Строить по порядку: точки опоры → складки → тени.",
+    "Одежда тянется к опорной ноге.",
+    "Капюшон лежит на плечах и шее сзади, шнурки висят прямо под тяжестью."
+   ],
+   "sia": [
+    "Оборка: сначала масса, волна — только по внешнему краю.",
+    "Бант — один узел, две петли, два хвоста.",
+    "Оборки раскрываются наружу от шва."
+   ],
+   "moa": [
+    "Свет на этот раз справа сверху — сдвинуть все тени вместе с ним.",
+    "Где ткани перекрываются, верхняя бросает тень на нижнюю.",
+    "Добавить контактные тени под ногами и табуретом, чтобы они стояли на полу."
+   ]
+  },
+  "weak": [
+   "закрепили число петель и хвостов банта словом «ровно»",
+   "свели направление света и тень на полу в одну фразу",
+   "записали места складок в позе сидя числами"
+  ],
+  "outfit": {
+   "haru": "лавандовое худи и плиссированная юбка",
+   "sia": "тёмно-синее платье до икр с фартуком в оборках",
+   "moa": "блузка с бантом и длинная юбка, сидит на табурете"
+  },
+  "comments": {
+   "x1": "Красная клетчатая бабочка Моа есть в обоих наборах — наряд с листа персонажа перекрыл заказанную блузку с бантом.",
+   "x2": "Правило о свете справа сверху выполнено в обоих наборах: тени слева внизу.",
+   "x3": "Позы сидя и стоя естественны.",
+   "teacher": "Пропущены «одежда тянется к опорной ноге» и «две петли банта». Наряд Моа определили не правила, а приложенный референс — при референсе строку о наряде нужно писать сильнее."
+  },
+  "actual": {
+   "s1_haru": "Шнурки худи висят прямо. Натяжение одежды к опорной ноге слабое",
+   "s1_sia": "Платье с фартуком в оборках. Оборки раскрываются наружу",
+   "s1_moa": "Сидит на табурете, тень падает влево вниз. Красная клетчатая бабочка и белые носки похожи на школьную одежду",
+   "s2_haru": "Юбка стала светло-фиолетовой. Поза похожа на набор 1",
+   "s2_sia": "Почти как набор 1. Бант у воротника слишком мал, чтобы сосчитать петли",
+   "s2_moa": "Чёткая контактная тень под ножками табурета. Клетчатая бабочка осталась"
+  }
+ },
+ "uz": {
+  "short": "Tuzilmani avval chizish studiyasi 02 · Amaliy qism",
+  "theme": "tayanch → burma → soya · burmali hoshiya · o‘tirish · yorug‘lik yo‘nalishi",
+  "stage": "kursi qo‘yilgan podium oxiri",
+  "parts": [
+   "1-qism Tik turish",
+   "2-qism Burmali hoshiya",
+   "3-qism O‘tirish",
+   "4-qism Yorug‘lik yo‘nalishi"
+  ],
+  "rules": {
+   "haru": [
+    "Tartib bilan quring: tayanch nuqtalar → burmalar → soyalar.",
+    "Kiyim og‘irlik tushgan oyoq tomonga tortiladi.",
+    "Kapyushon yelka va bo‘yin ortida yotadi, iplari og‘irlikdan to‘g‘ri osiladi."
+   ],
+   "sia": [
+    "Burmali hoshiyada avval umumiy shakl, to‘lqin faqat tashqi chetida.",
+    "Lentada bitta tugun, ikkita halqa, ikkita dum.",
+    "Burmali hoshiya chokdan tashqariga ochiladi."
+   ],
+   "moa": [
+    "Bu safar yorug‘lik o‘ng yuqorida — hamma soyani birga suring.",
+    "Matolar ustma-ust tushganda ustki mato pastkisiga soya tashlaydi.",
+    "Oyoq va kursi ostiga tegish soyasi qo‘yib, ularni polga qo‘ying."
+   ]
+  },
+  "weak": [
+   "lenta halqa va dumlari sonini «aynan» so‘zi bilan mahkamladik",
+   "yorug‘lik yo‘nalishini poldagi soya bilan bitta jumlaga jamladik",
+   "o‘tirgandagi burmalar joyini raqam bilan yozdik"
+  ],
+  "outfit": {
+   "haru": "lavanda xudi va plisse yubka",
+   "sia": "burmali fartukli boldirgacha to‘q ko‘k ko‘ylak",
+   "moa": "lentali bluzka va uzun yubka, kursida o‘tirgan"
+  },
+  "comments": {
+   "x1": "Moaning qizil katakli kapalak bo‘yinbog‘i ikkala to‘plamda ham bor. Qahramon varag‘idagi kiyim so‘ralgan lentali bluzkani bosib ketdi.",
+   "x2": "Yorug‘likni o‘ng yuqoriga o‘tkazish qoidasi ikkala to‘plamda bajarildi — soyalar chap pastda.",
+   "x3": "O‘tirgan va tik turgan pozalar tabiiy.",
+   "teacher": "O‘tkazib yuborilgani — «tayanch oyoqqa tortilgan kiyim» va «lentaning ikki halqasi». Moaning kiyimini qoida emas, biriktirilgan namunaviy rasm belgiladi — namuna qo‘shganda kiyim qatorini kuchliroq yozing."
+  },
+  "actual": {
+   "s1_haru": "Xudi iplari to‘g‘ri osiladi. Kiyimning tayanch oyoqqa tortilishi zaif",
+   "s1_sia": "Burmali fartukli ko‘ylak. Hoshiya tashqariga ochiladi",
+   "s1_moa": "Kursida o‘tiribdi. Soya chap pastga tushadi. Qizil katakli bo‘yinbog‘ va oq paypoq maktab kiyimiga o‘xshaydi",
+   "s2_haru": "Yubka och binafsha rangga o‘zgardi. Poza 1-to‘plamga o‘xshash",
+   "s2_sia": "1-to‘plam bilan deyarli bir xil. Yoqadagi lenta kichik, halqalarini sanash qiyin",
+   "s2_moa": "Kursi oyoqlari ostida tegish soyasi aniq. Katakli bo‘yinbog‘ qolgan"
+  }
+ },
+ "vi": {
+  "short": "Vẽ cấu trúc trước · Phòng thí nghiệm 02 · Phần thực hành",
+  "theme": "điểm tựa → nếp gấp → bóng · bèo nhún · ngồi · hướng sáng",
+  "stage": "cuối sàn diễn có đặt ghế",
+  "parts": [
+   "Phần 1 Tư thế đứng",
+   "Phần 2 Bèo nhún",
+   "Phần 3 Ngồi",
+   "Phần 4 Hướng sáng"
+  ],
+  "rules": {
+   "haru": [
+    "Xếp theo thứ tự: điểm tựa → nếp gấp → bóng.",
+    "Quần áo bị kéo về phía chân trụ.",
+    "Mũ áo vắt trên vai và gáy, dây rút rủ thẳng theo trọng lực."
+   ],
+   "sia": [
+    "Bèo nhún vẽ khối trước, sóng chỉ ở mép ngoài.",
+    "Nơ gồm một nút, hai vòng, hai đuôi.",
+    "Bèo nhún xòe ra ngoài từ đường may."
+   ],
+   "moa": [
+    "Lần này nguồn sáng ở trên bên phải — dời mọi bóng theo.",
+    "Chỗ vải chồng lên nhau, lớp trên đổ bóng lên lớp dưới.",
+    "Thêm bóng tiếp xúc dưới chân và ghế để chúng đứng trên sàn."
+   ]
+  },
+  "weak": [
+   "chốt số vòng và đuôi nơ bằng chữ “đúng”",
+   "gom hướng sáng cùng bóng trên sàn vào một câu",
+   "ghi vị trí nếp gấp khi ngồi bằng con số"
+  ],
+  "outfit": {
+   "haru": "hoodie tím oải hương và váy xếp ly",
+   "sia": "váy navy dài tới bắp chân có tạp dề bèo",
+   "moa": "áo blouse thắt nơ và váy dài, ngồi trên ghế"
+  },
+  "comments": {
+   "x1": "Nơ bướm caro đỏ của Moa xuất hiện ở cả hai bộ. Trang phục trong bảng thiết lập đã đè lên áo blouse nơ được yêu cầu.",
+   "x2": "Quy tắc dời nguồn sáng lên trên bên phải được giữ ở cả hai bộ — bóng nằm dưới bên trái.",
+   "x3": "Tư thế ngồi và đứng đều tự nhiên.",
+   "teacher": "Bị sót là “quần áo kéo về chân trụ” và “hai vòng nơ”. Trang phục của Moa không do quy tắc mà do ảnh tham chiếu quyết định — khi đính kèm ảnh tham chiếu, hãy viết dòng trang phục mạnh hơn."
+  },
+  "actual": {
+   "s1_haru": "Dây hoodie rủ thẳng. Quần áo kéo về chân trụ còn yếu",
+   "s1_sia": "Váy có tạp dề bèo. Bèo xòe ra ngoài",
+   "s1_moa": "Ngồi trên ghế. Bóng đổ về dưới bên trái. Nơ bướm caro đỏ và tất trắng trông như đồ đi học",
+   "s2_haru": "Váy đổi thành tím nhạt. Tư thế giống bộ 1",
+   "s2_sia": "Gần như bộ 1. Nơ ở cổ nhỏ quá, khó đếm số vòng",
+   "s2_moa": "Bóng tiếp xúc dưới chân ghế rõ ràng. Nơ bướm caro vẫn còn"
+  }
+ }
+}
