@@ -1,0 +1,156 @@
+{
+ "version": "1.0",
+ "date": "2026-12-05",
+ "sid": "sf02",
+ "repo": "structure_first_drawing_lab_02",
+ "short": "구조 먼저 그리기 연구실 02 · 실천편",
+ "theme": "접점 → 주름 → 그림자 · 프릴 · 앉기 · 광원",
+ "stage": "의자가 놓인 런웨이 끝",
+ "stage_en": "a white stool at the end of the runway",
+ "parts": [
+  [
+   "01_standing.html",
+   "1부 서 있는 자세"
+  ],
+  [
+   "02_frills.html",
+   "2부 프릴"
+  ],
+  [
+   "03_sitting.html",
+   "3부 앉기"
+  ],
+  [
+   "04_light_dir.html",
+   "4부 광원"
+  ]
+ ],
+ "framing": "full body",
+ "outfit": {
+  "haru": "loose lavender hoodie, knee-length pleated skirt, black tights, sneakers",
+  "sia": "classic long-sleeved calf-length navy dress with a frilled white apron and a ribbon at the collar (lab costume)",
+  "moa": "cream blouse with a ribbon tie, long flared skirt, cardigan"
+ },
+ "outfit_ko": {
+  "haru": "라벤더 후드와 주름치마",
+  "sia": "프릴 앞치마가 달린 종아리 길이 남색 원피스",
+  "moa": "리본 블라우스와 긴 치마, 의자에 앉은 자세"
+ },
+ "pose": {
+  "haru": "standing at the end of the runway, weight on one leg",
+  "sia": "standing with a small turn, apron frills swaying",
+  "moa": "sitting on a white stool at the end of the runway, legs together, hands on the knees"
+ },
+ "style": null,
+ "rules": {
+  "haru": [
+   [
+    "접점 → 주름 → 그림자 순서로 쌓는다.",
+    "Order: contact points, then folds, then shadows.",
+    "Work in order: contact points first (shoulders, chest, elbows), then the main folds from them, then the shadows that sit on those folds."
+   ],
+   [
+    "무게를 실은 다리 쪽으로 옷이 당겨진다.",
+    "Clothes pull toward the weight-bearing leg.",
+    "Weight on the right leg: the skirt and hoodie pull diagonally toward the right hip, folds point there."
+   ],
+   [
+    "후드는 어깨와 목뒤에 걸리고, 끈은 중력으로 곧게 내려온다.",
+    "The hood rests on the shoulders; the strings hang straight.",
+    "The hood rests on the shoulders and the back of the neck in 2-3 soft folds; both drawstrings hang straight down with gravity."
+   ]
+  ],
+  "sia": [
+   [
+    "프릴은 덩어리 먼저, 물결은 바깥 가장자리에만.",
+    "Frills: block in the mass first, waves only at the outer edge.",
+    "Draw each frill as one ruffled band: wavy only along the outer border, the inner edge stays gathered and straight."
+   ],
+   [
+    "리본은 매듭 하나, 고리 둘, 꼬리 둘.",
+    "A ribbon has one knot, two loops and two tails.",
+    "Every ribbon: one center knot, exactly two loops, two tails hanging down with gravity."
+   ],
+   [
+    "프릴은 꿰맨 선에서 바깥쪽으로 벌어진다.",
+    "Frills open outward from the seam.",
+    "Ruffles open away from the seam; they never fold back inward toward the body."
+   ]
+  ],
+  "moa": [
+   [
+    "이번 광원은 오른쪽 위 — 모든 그림자를 함께 옮긴다.",
+    "The light comes from the upper right this time.",
+    "Light from the upper right: every shadow — face, folds, frills, floor — falls to the lower left. No shadow may point another way."
+   ],
+   [
+    "겹친 천은 위 천이 아래 천에 그림자를 드리운다.",
+    "The upper layer casts a shadow on the lower one.",
+    "Seated: fabric bunches in 2-3 folds at the front of the hips and across the knees; wherever layers overlap (cardigan over blouse, skirt over the stool) the upper layer casts a thin shadow on the one below."
+   ],
+   [
+    "발과 의자 아래에 닿는 그림자를 넣어 바닥에 붙인다.",
+    "Add contact shadows under the feet and the stool.",
+    "Add a small dark contact shadow directly under the feet and the stool legs so the figure sits on the floor."
+   ]
+  ]
+ },
+ "weak": [
+  "리본 고리·꼬리 개수를 '정확히'로 못 박았다",
+  "광원 방향을 바닥 그림자까지 한 문장으로 묶었다",
+  "앉은 자세의 주름 자리를 숫자로 적었다"
+ ],
+ "baseline": [
+  [
+   "모든 인물은 20대 성인이다. 성인 비율(약 7두신)로 그린다.",
+   "All characters are adult women in their twenties, adult proportions of about 7 heads tall."
+  ],
+  [
+   "노출·속옷·몸에 비치는 옷, 특정 신체 부위 강조를 그리지 않는다.",
+   "No nudity, no underwear, no see-through clothing, no emphasis on specific body parts."
+  ],
+  [
+   "학교 교복과 학교 옷 이름을 쓰지 않는다. 치마는 무릎 길이 이상.",
+   "No school uniforms or school clothing; skirts at knee length or longer."
+  ],
+  [
+   "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.",
+   "Not resembling any real person or famous character; no text, numbers or logos in the image."
+  ]
+ ],
+ "chars": {
+  "haru": [
+   "하루",
+   "분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈",
+   "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes"
+  ],
+  "sia": [
+   "시아",
+   "긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이",
+   "Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings"
+  ],
+  "moa": [
+   "모아",
+   "긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈",
+   "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes"
+  ]
+ },
+ "role": {
+  "haru": [
+   "형태",
+   "구조·비율·자리"
+  ],
+  "sia": [
+   "표현",
+   "빛·감정·움직임"
+  ],
+  "moa": [
+   "마감",
+   "소재·디테일·점검"
+  ]
+ },
+ "judging": {},
+ "comments": {},
+ "final": {},
+ "actual": {}
+}
